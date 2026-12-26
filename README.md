@@ -1,6 +1,6 @@
 # Inglés: verbos y vocabulario
 
-App web instalable (PWA) para aprender los tiempos verbales y el vocabulario inglés. Funciona sin conexión y guarda el progreso en el dispositivo.
+App web instalable (PWA) para aprender los tiempos verbales y el vocabulario inglés. Incluye 11 juegos. Funciona sin conexión y guarda el progreso en el dispositivo.
 
 ## Publicarla en GitHub Pages
 
