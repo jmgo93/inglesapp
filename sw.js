@@ -3,7 +3,7 @@
    al subir cambios a GitHub, se ven la siguiente vez que abras la app.
    El progreso NO está aquí (vive en localStorage), así que actualizar no lo borra. */
 const CACHE = 'ingles-verbos-app';
-const FILES = ['./', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
+const FILES = ['./', './diccionario.json', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE)

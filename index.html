@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Inglés: verbos y vocabulario</title>
-<meta name="claude:search" content="Aplicación móvil para aprender inglés desde el español. Enseña los tiempos verbales en 36 lecciones, con conjugador, línea del tiempo, verbos irregulares y vocabulario. Propone ejercicios aleatorios de 14 tipos, lee las frases en voz alta y programa repasos. Parecida a un curso de idiomas o a tarjetas de estudio.">
+<meta name="claude:search" content="Aplicación móvil para aprender inglés desde el español. Enseña los tiempos verbales en 36 lecciones, con conjugador, línea del tiempo, verbos irregulares y vocabulario. Propone ejercicios aleatorios de 17 tipos, incluye un diccionario con frases, lee las frases en voz alta y programa repasos. Parecida a un curso de idiomas o a tarjetas de estudio.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
 <meta name="theme-color" content="#ffd83d">
 <link rel="manifest" href="./manifest.json">
@@ -18,65 +18,70 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
-h1,h2,h3,p{margin:0}h1{font-size:32px;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}h2{font-size:21px;line-height:1.2}h3{font-size:17px}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:calc(17px*(1 + (var(--z,1) - 1)*1));line-height:1.45;font-family: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,p{margin:0}h1{font-size:calc(32px*(1 + (var(--z,1) - 1)*0.4));line-height:1.08;letter-spacing:-.02em;text-wrap:balance}h2{font-size:calc(21px*(1 + (var(--z,1) - 1)*0.7));line-height:1.2}h3{font-size:calc(17px*(1 + (var(--z,1) - 1)*1))}
 button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;touch-action:manipulation}
 :focus-visible{outline:3px solid var(--s);outline-offset:2px}
 #app{max-width:520px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 18px calc(96px + env(safe-area-inset-bottom));display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
 #nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5}
 #nav div{max-width:520px;margin:auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
-#nav button{min-height:62px;font-size:13px;color:var(--soft);display:grid;justify-items:center;align-content:center;gap:3px;padding:4px 0}
+#nav button{min-height:62px;font-size:calc(13px*(1 + (var(--z,1) - 1)*.25));color:var(--soft);display:grid;justify-items:center;align-content:center;gap:3px;padding:4px 0}
 #nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 #nav [aria-current]{color:var(--ink);font-weight:700}#nav [aria-current] svg{fill:var(--mark);stroke:light-dark(#221c44,#fff)}
-.big{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;padding:12px 18px;border-radius:14px;background:var(--btn);color:var(--onbtn);font-weight:700;font-size:18px}
+.big{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;padding:12px 18px;border-radius:14px;background:var(--btn);color:var(--onbtn);font-weight:700;font-size:calc(18px*(1 + (var(--z,1) - 1)*1))}
 .big:disabled{opacity:.35}.sec{background:var(--card);color:var(--ink)}
-.soft{color:var(--soft)}.small{font-size:15px}
+.soft{color:var(--soft)}.small{font-size:calc(15px*(1 + (var(--z,1) - 1)*1))}
 .hero{background:var(--mark);color:var(--onmark);border-radius:24px;padding:22px 20px;display:grid;gap:18px}
 .hero .big{background:#221c44;color:#fff}.hero .axis{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding-top:22px}
 .hero .axis::before{content:"";position:absolute;top:8px;left:0;right:0;height:3px;background:#221c44;border-radius:2px}
-.hero .axis button{position:relative;text-align:left;padding:4px 0;min-height:62px;line-height:1.25;font-size:15px}
+.hero .axis button{position:relative;text-align:left;padding:4px 0;min-height:62px;line-height:1.25;font-size:calc(15px*(1 + (var(--z,1) - 1)*1))}
 .hero .axis button::before{content:"";position:absolute;top:-21px;left:0;width:17px;height:17px;border-radius:50%;background:var(--mark);border:3px solid #221c44}
-.hero .axis button:nth-child(2)::before{background:#221c44}.hero .axis b{display:block;font-size:17px}
-.stats{display:flex;gap:10px}.stats div{flex:1;background:var(--card);border-radius:14px;padding:12px;font-size:14px;color:var(--soft)}.stats b{display:block;font-size:26px;line-height:1.1;color:var(--ink)}
+.hero .axis button:nth-child(2)::before{background:#221c44}.hero .axis b{display:block;font-size:calc(17px*(1 + (var(--z,1) - 1)*1))}
+.stats{display:flex;gap:10px}.stats div{flex:1;background:var(--card);border-radius:14px;padding:12px;font-size:calc(14px*(1 + (var(--z,1) - 1)*1));color:var(--soft)}.stats b{display:block;font-size:calc(26px*(1 + (var(--z,1) - 1)*0.7));line-height:1.1;color:var(--ink)}
 .list{display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
-.row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card);border-radius:14px;padding:12px 14px;min-height:56px}.row>span:not(.id):not(.pct):not([aria-hidden]){flex:1}
-.row small{display:block;color:var(--soft);font-size:14px;line-height:1.35}.row .id{flex:none;width:34px;font-weight:700}.row[disabled]{opacity:.5}
-.pct{flex:none;font-weight:700;font-size:15px}.done{background:var(--mark);color:var(--onmark);border-radius:8px;padding:2px 8px}
+.row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card);border-radius:14px;padding:12px 14px;min-height:56px}.row>span:not(.id):not(.pct):not([aria-hidden]):not(.ctl){flex:1}.ctl{flex:none;display:grid;gap:8px;align-self:start}
+.row small{display:block;color:var(--soft);font-size:calc(14px*(1 + (var(--z,1) - 1)*1));line-height:1.35}.row .id{flex:none;width:34px;font-weight:700}.row[disabled]{opacity:.5}
+.pct{flex:none;font-weight:700;font-size:calc(15px*(1 + (var(--z,1) - 1)*1))}.done{background:var(--mark);color:var(--onmark);border-radius:8px;padding:2px 8px}
 .unit{display:grid;gap:8px}.unit h2{padding-top:6px}
 .S{color:var(--s)}.A{color:var(--a);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}.V{color:var(--v);font-weight:700}.E{color:var(--e);font-weight:800;text-decoration:underline double;text-underline-offset:4px}
-.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}
-.formula{display:grid;gap:12px;background:var(--card);border-radius:16px;padding:16px}.formula div{font-size:20px;line-height:1.35}.formula small{display:block;font-size:14px;color:var(--soft)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:calc(14px*(1 + (var(--z,1) - 1)*1))}
+.formula{display:grid;gap:12px;background:var(--card);border-radius:16px;padding:16px}.formula div{font-size:calc(20px*(1 + (var(--z,1) - 1)*1));line-height:1.35}.formula small{display:block;font-size:calc(14px*(1 + (var(--z,1) - 1)*1));color:var(--soft)}
 .note{border-radius:16px;padding:14px 16px;background:var(--card)}.trap{background:var(--nobg)}.note h3{margin-bottom:4px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{min-height:48px;padding:8px 14px;border-radius:12px;background:var(--card);font-size:16px}.chips [aria-pressed=true]{background:var(--btn);color:var(--onbtn);font-weight:700}
-.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);background:var(--card);border-radius:14px;padding:4px}.seg button{min-height:48px;border-radius:11px;font-size:15px;padding:4px}.seg [aria-pressed=true]{background:var(--btn);color:var(--onbtn);font-weight:700}
-.conj{border-bottom:1px solid var(--line);padding:12px 0;display:flex;gap:10px;align-items:center}.conj>div{flex:1}.conj .en{font-size:19px}.conj small{display:block;color:var(--soft);font-size:14px}
-.snd{flex:none;width:48px;height:48px;border-radius:50%;background:var(--card);display:inline-grid;place-items:center;font-size:20px}.row .snd,.formula .snd,.note .snd{background:var(--bg)}
-select,input[type=text],input[type=search],textarea{width:100%;min-height:52px;border:2px solid var(--line);border-radius:13px;background:var(--bg);padding:10px 14px;font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{min-height:48px;padding:8px 14px;border-radius:12px;background:var(--card);font-size:calc(16px*(1 + (var(--z,1) - 1)*1))}.chips [aria-pressed=true]{background:var(--btn);color:var(--onbtn);font-weight:700}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);background:var(--card);border-radius:14px;padding:4px}.seg button{min-height:48px;border-radius:11px;font-size:calc(15px*(1 + (var(--z,1) - 1)*1));padding:4px}.seg [aria-pressed=true]{background:var(--btn);color:var(--onbtn);font-weight:700}
+.conj{border-bottom:1px solid var(--line);padding:12px 0;display:flex;gap:10px;align-items:center}.conj>div{flex:1}.conj .en{font-size:calc(19px*(1 + (var(--z,1) - 1)*1))}.conj small{display:block;color:var(--soft);font-size:calc(14px*(1 + (var(--z,1) - 1)*1))}
+.snd{flex:none;width:48px;height:48px;border-radius:50%;background:var(--card);display:inline-grid;place-items:center;font-size:calc(20px*(1 + (var(--z,1) - 1)*1))}.row .snd,.formula .snd,.note .snd{background:var(--bg)}
+select,input[type=text],input[type=search],textarea{width:100%;min-height:52px;border:2px solid var(--line);border-radius:13px;background:var(--bg);padding:10px 14px;font-size:calc(18px*(1 + (var(--z,1) - 1)*1))}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--s)}label{display:grid;gap:6px;font-weight:600}
 .check{display:flex;align-items:center;gap:12px;font-weight:400;min-height:48px}.check input{width:24px;height:24px;flex:none;accent-color:var(--s)}
 .back{justify-self:start;min-height:48px;padding:0 12px 0 0;font-weight:600}
 .tl{display:block;width:100%;text-align:left;padding:10px 0;border-bottom:1px solid var(--line)}.tl .bar{position:relative;height:26px;display:block;margin-top:4px;background:linear-gradient(var(--line),var(--line)) center/100% 2px no-repeat}
 .tl i{position:absolute;top:6px;height:14px;border-radius:7px;background:var(--v)}.tl i.dot{width:14px;margin-left:-7px}.tl i.ghost{width:14px;margin-left:-7px;background:var(--bg);border:3px dashed var(--v)}.tl i.rep{background:repeating-linear-gradient(90deg,var(--v) 0 8px,transparent 8px 18px);border-radius:0}.tl i.light{background:var(--a)}
 .tl .now{position:absolute;left:60%;top:0;bottom:0;width:3px;margin-left:-1px;background:var(--e);border-radius:0;height:auto}
-.tlhead{position:relative;height:22px;font-size:14px;color:var(--soft)}.tlhead span{position:absolute}.tlhead span:nth-child(2){left:60%;transform:translateX(-50%);color:var(--e);font-weight:700}.tlhead span:last-child{right:0}
+.tlhead{position:relative;height:22px;font-size:calc(14px*(1 + (var(--z,1) - 1)*1));color:var(--soft)}.tlhead span{position:absolute}.tlhead span:nth-child(2){left:60%;transform:translateX(-50%);color:var(--e);font-weight:700}.tlhead span:last-child{right:0}
 #ses{position:fixed;inset:0;background:var(--bg);z-index:10;display:flex;flex-direction:column}
-#ses>*{width:100%;max-width:520px;margin:0 auto}.top{display:flex;align-items:center;gap:12px;padding:max(8px,env(safe-area-inset-top)) 16px 4px}.top button{width:48px;height:48px;font-size:24px;margin-left:-12px}.prog{flex:1;height:10px;border-radius:5px;background:var(--card);overflow:hidden}.prog i{display:block;height:100%;background:var(--mark);transition:width .25s}
-.ex{flex:1;overflow-y:auto;padding:10px 18px 20px;display:flex;flex-direction:column;gap:18px}.ex h1{font-size:23px}.prompt{font-size:23px;line-height:1.4;font-weight:600}.prompt .snd{vertical-align:middle;margin-left:4px}
+#ses>*{width:100%;max-width:520px;margin:0 auto}.top{display:flex;align-items:center;gap:12px;padding:max(8px,env(safe-area-inset-top)) 16px 4px}.top button{width:48px;height:48px;font-size:calc(24px*(1 + (var(--z,1) - 1)*0.7));margin-left:-12px}.prog{flex:1;height:10px;border-radius:5px;background:var(--card);overflow:hidden}.prog i{display:block;height:100%;background:var(--mark);transition:width .25s}
+.ex{flex:1;overflow-y:auto;padding:10px 18px 20px;display:flex;flex-direction:column;gap:18px}.ex h1{font-size:calc(23px*(1 + (var(--z,1) - 1)*0.7))}.prompt{font-size:calc(23px*(1 + (var(--z,1) - 1)*0.7));line-height:1.4;font-weight:600}.prompt .snd{vertical-align:middle;margin-left:4px}
 .hole{display:inline-block;min-width:76px;border-bottom:4px solid var(--mark);text-align:center;line-height:1.2}mark{background:var(--mark);color:var(--onmark);border-radius:5px;padding:0 4px}
-.opts{display:grid;gap:10px;margin-top:auto}.opt{min-height:56px;padding:11px 16px;border-radius:14px;border:2px solid var(--line);text-align:left;font-size:18px;line-height:1.3;overflow-wrap:break-word}.opt.sel{border-color:var(--s);background:var(--card)}.opt.ok{border-color:var(--v);background:var(--okbg)}.opt.no{border-color:var(--e);background:var(--nobg)}
-.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:auto}.pairs>div{display:grid;gap:10px;grid-auto-rows:1fr}.pairs .opt{padding:8px 10px;font-size:16px}.pairs .gone{opacity:.3}
-.tray{min-height:120px;border-bottom:3px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;padding-bottom:10px}.bank{display:flex;flex-wrap:wrap;gap:8px}.w{min-height:48px;padding:8px 14px;border-radius:12px;border:2px solid var(--line);font-size:18px;background:var(--bg)}.w[disabled]{opacity:.2}
-.tap{display:flex;flex-wrap:wrap;gap:6px 4px}.tap button{min-height:48px;padding:4px 7px;font-size:22px;font-weight:600;border-radius:9px;border-bottom:2px dotted var(--line)}.tap .bad{background:var(--nobg);text-decoration:line-through}
-.listen{display:flex;gap:14px;justify-content:center;padding:10px 0}.listen .snd{width:104px;height:104px;font-size:42px;background:var(--mark);color:var(--onmark)}.listen .snd+.snd{width:72px;height:72px;font-size:28px;align-self:center;background:var(--card)}
-.card{flex:1;min-height:250px;max-height:400px;width:100%;border-radius:24px;background:var(--mark);color:var(--onmark);padding:22px;display:grid;place-content:center;justify-items:center;gap:10px;text-align:center;font-size:27px;font-weight:700;line-height:1.25}.card .em{font-size:64px;line-height:1.1}.card small{font-size:16px;font-weight:500}
-.foot{padding:12px 18px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:grid;gap:10px;grid-template-columns:minmax(0,1fr);max-height:62vh;overflow-y:auto}.foot.ok{background:var(--okbg)}.foot.no{background:var(--nobg)}.foot .ans{font-size:19px;font-weight:600;line-height:1.35}.fbh{display:flex;align-items:center;gap:8px}.fbh h2{flex:1}.foot .snd{background:var(--bg)}.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.trio .big{font-size:15px;padding:8px}
-.link{min-height:44px;text-decoration:underline;text-underline-offset:4px;justify-self:start;text-align:left;font-size:16px}
-.score{font-size:84px;font-weight:800;line-height:1;letter-spacing:-.04em}
-.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cat{background:var(--card);border-radius:16px;min-height:104px;padding:14px;text-align:left;display:grid;align-content:space-between;gap:6px;font-weight:700;line-height:1.2}.cat span{font-size:28px}.cat small{font-weight:400;color:var(--soft)}
+.opts{display:grid;gap:10px;margin-top:auto}.opt{min-height:56px;padding:11px 16px;border-radius:14px;border:2px solid var(--line);text-align:left;font-size:calc(18px*(1 + (var(--z,1) - 1)*1));line-height:1.3;overflow-wrap:break-word}.opt.sel{border-color:var(--s);background:var(--card)}.opt.ok{border-color:var(--v);background:var(--okbg)}.opt.no{border-color:var(--e);background:var(--nobg)}
+.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:auto}.pairs>div{display:grid;gap:10px;grid-auto-rows:1fr}.pairs .opt{padding:8px 10px;font-size:calc(16px*(1 + (var(--z,1) - 1)*1))}.pairs .gone{opacity:.3}
+.tray{min-height:120px;border-bottom:3px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;padding-bottom:10px}.bank{display:flex;flex-wrap:wrap;gap:8px}.w{min-height:48px;padding:8px 14px;border-radius:12px;border:2px solid var(--line);font-size:calc(18px*(1 + (var(--z,1) - 1)*1));background:var(--bg)}.w[disabled]{opacity:.2}
+.tap{display:flex;flex-wrap:wrap;gap:6px 4px}.tap button{min-height:48px;padding:4px 7px;font-size:calc(22px*(1 + (var(--z,1) - 1)*0.7));font-weight:600;border-radius:9px;border-bottom:2px dotted var(--line)}.tap .bad{background:var(--nobg);text-decoration:line-through}
+.listen{display:flex;gap:14px;justify-content:center;padding:10px 0}.listen .snd{width:104px;height:104px;font-size:calc(42px*(1 + (var(--z,1) - 1)*0.4));background:var(--mark);color:var(--onmark)}.listen .snd+.snd{width:72px;height:72px;font-size:calc(28px*(1 + (var(--z,1) - 1)*0.4));align-self:center;background:var(--card)}
+.card{flex:1;min-height:250px;max-height:400px;width:100%;border-radius:24px;background:var(--mark);color:var(--onmark);padding:22px;display:grid;place-content:center;justify-items:center;gap:10px;text-align:center;font-size:calc(27px*(1 + (var(--z,1) - 1)*0.7));font-weight:700;line-height:1.25}.card .em{font-size:calc(64px*(1 + (var(--z,1) - 1)*0.4));line-height:1.1}.card small{font-size:calc(16px*(1 + (var(--z,1) - 1)*1));font-weight:500}
+.foot{padding:12px 18px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:grid;gap:10px;grid-template-columns:minmax(0,1fr);max-height:62vh;overflow-y:auto}.foot.ok{background:var(--okbg)}.foot.no{background:var(--nobg)}.foot .ans{font-size:calc(19px*(1 + (var(--z,1) - 1)*1));font-weight:600;line-height:1.35}.fbh{display:flex;align-items:center;gap:8px}.fbh h2{flex:1}.foot .snd{background:var(--bg)}.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.trio .big{font-size:calc(15px*(1 + (var(--z,1) - 1)*1));padding:8px}.foot .opt{}
+.multi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:auto}.verb{font-size:calc(46px*(1 + (var(--z,1) - 1)*0.4));font-weight:800;line-height:1.05}.aa{flex:none;font-weight:800;font-size:calc(20px*(1 + (var(--z,1) - 1)*1))!important;margin:0 -10px 0 0!important}
+.add{flex:none;min-width:48px;min-height:48px;border-radius:12px;background:var(--btn);color:var(--onbtn);font-size:calc(24px*(1 + (var(--z,1) - 1)*0.7));font-weight:700}.add.on{background:var(--mark);color:var(--onmark)}
+details summary{min-height:48px;display:flex;align-items:center;font-weight:700;cursor:pointer}details>div{display:grid;gap:12px;padding-bottom:8px}a{color:var(--s)}
+.opt,.w,.card,h1,.cat{hyphens:manual;overflow-wrap:break-word}
+.link{min-height:44px;text-decoration:underline;text-underline-offset:4px;justify-self:start;text-align:left;font-size:calc(16px*(1 + (var(--z,1) - 1)*1))}
+.score{font-size:calc(84px*(1 + (var(--z,1) - 1)*0.4));font-weight:800;line-height:1;letter-spacing:-.04em}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cat{background:var(--card);border-radius:16px;min-height:104px;padding:14px;text-align:left;display:grid;align-content:space-between;gap:6px;font-weight:700;line-height:1.2}.cat span{font-size:calc(28px*(1 + (var(--z,1) - 1)*0.4))}.cat small{font-weight:400;color:var(--soft)}
 .mv{width:180px;height:110px;flex:none}.row .mv{width:84px;height:52px}.mv *{vector-effect:non-scaling-stroke}
 #dlg{border:0;border-radius:22px;padding:22px;width:min(90vw,420px);background:var(--bg);color:var(--ink)}#dlg::backdrop{background:#0009}#dlg form{display:grid;gap:14px}
-#toast{position:fixed;left:16px;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));max-width:480px;margin:auto;background:#221c44;color:#fff;border:1px solid #6b6590;border-radius:14px;padding:14px 16px;z-index:30;font-size:16px}[hidden]{display:none!important}
+#toast{position:fixed;left:16px;right:16px;top:calc(12px + env(safe-area-inset-top));max-width:480px;margin:auto;background:#221c44;color:#fff;border:1px solid #6b6590;border-radius:14px;padding:14px 16px;z-index:30;font-size:calc(16px*(1 + (var(--z,1) - 1)*1))}[hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero .axis button{font-size:calc(15px*(1 + (var(--z,1) - 1)*.3))}.hero .axis b{font-size:calc(17px*(1 + (var(--z,1) - 1)*.15))}.stats div{font-size:calc(14px*(1 + (var(--z,1) - 1)*.3))}.stats b{font-size:26px}.stats div{padding:12px 10px}.seg button{font-size:calc(15px*(1 + (var(--z,1) - 1)*.2))}.cat{font-size:calc(17px*(1 + (var(--z,1) - 1)*.35))}
 </style>
 </head>
 <body>
@@ -808,6 +813,263 @@ get on with=llevarse bien con|I [get on with] my boss.|Me llevo bien con mi jefe
 run out of=quedarse sin|We often [run out of] milk.|A menudo nos quedamos sin leche.|run away;go out of;take out`};
 const RAW_IRR='be was/were been ser, estar;become became become convertirse en;begin began begun empezar;break broke broken romper;bring brought brought traer;build built built construir;buy bought bought comprar;catch caught caught coger;choose chose chosen elegir;come came come venir;cost cost cost costar;cut cut cut cortar;do did done hacer;drink drank drunk beber;drive drove driven conducir;eat ate eaten comer;fall fell fallen caer;feel felt felt sentir;find found found encontrar;fly flew flown volar;forget forgot forgotten olvidar;get got got conseguir, llegar;give gave given dar;go went gone ir;grow grew grown crecer;have had had tener, haber;hear heard heard oír;hit hit hit golpear;keep kept kept guardar, mantener;know knew known saber, conocer;learn learnt learnt aprender;leave left left irse, dejar;lend lent lent prestar;let let let permitir;lose lost lost perder;make made made hacer, fabricar;meet met met conocer, quedar;pay paid paid pagar;put put put poner;read read read leer;ring rang rung sonar, llamar;run ran run correr;say said said decir;see saw seen ver;sell sold sold vender;send sent sent enviar;shut shut shut cerrar;sing sang sung cantar;sit sat sat sentarse;sleep slept slept dormir;speak spoke spoken hablar;spend spent spent gastar, pasar (tiempo);stand stood stood estar de pie;steal stole stolen robar;swim swam swum nadar;take took taken tomar, llevar;teach taught taught enseñar;tell told told decir, contar;think thought thought pensar;throw threw thrown lanzar;understand understood understood entender;wake woke woken despertar;wear wore worn llevar puesto;win won won ganar;write wrote written escribir';
 
+CATS.push(...[["food", "Comida y bebida", "🍎"], ["house", "La casa", "🏠"], ["body", "Cuerpo y salud", "🩺"], ["jobs", "Trabajos", "👩‍🍳"], ["city", "Ciudad y transporte", "🚌"], ["nature", "Tiempo y naturaleza", "🌦️"], ["feelings", "Sentimientos", "🥳"]]);
+Object.assign(RAW_VOCAB,{
+food:`
+apple=manzana|He cut the [apple] in half.|Cortó la manzana por la mitad.
+bread=pan|I like rice more than [bread].|Me gusta el arroz más que el pan.
+butter=mantequilla|[Butter] is made from cream.|La mantequilla se hace con nata.
+cheese=queso|I don't like [cheese] very much.|No me gusta mucho el queso.
+egg=huevo|The chicken laid an [egg] this morning.|La gallina ha puesto un huevo esta mañana.
+fish=pescado|I like meat better than [fish].|Me gusta más la carne que el pescado.
+fruit=fruta|Fresh [fruit] is good for you.|La fruta fresca es buena para ti.
+meat=carne|Americans eat a lot of [meat].|Los estadounidenses comen un montón de carne.
+milk=leche|Children should drink [milk] every day.|Los niños deberían beber leche todos los días.
+potato=patata|I cut my finger peeling [potatoes].|Me corté el dedo pelando patatas.
+rice=arroz|I eat a lot of [rice].|Como un montón de arroz.
+salt=sal|Add more [salt] to the soup.|Añade más sal a la sopa.
+soup=sopa|Add more salt to the [soup].|Añade más sal a la sopa.
+sugar=azúcar|Add a little [sugar] and cream.|Añada un poco de azúcar y crema.
+tea=té|I'd like a cup of [tea].|Quisiera una taza de té.
+coffee=café|Do you drink [coffee] every day?|¿Bebes café todos los días?
+water=agua|All plants need [water] and light.|Todas las plantas necesitan luz y agua.
+wine=vino|Give me a bottle of [wine].|Dame una botella de vino.
+beer=cerveza|[Beer] bottles are made of glass.|Las botellas de cerveza están hechas de vidrio.
+cake=tarta|I want a piece of [cake].|Quiero un trozo de tarta.
+vegetable=verdura|He grows [vegetables] in his garden.|Cultiva verduras en su jardín.
+juice=zumo|I'd like an orange [juice].|Quisiera un zumo de naranja.
+lemon=limón|Tea with [lemon] for me, please.|Para mí un té con limón, por favor.
+onion=cebolla|I can eat anything but [onions].|Yo puedo comer lo que sea menos cebollas.`,
+house:`
+bed=cama|Are your kids still in [bed]?|¿Están tus niños todavía en la cama?
+chair=silla|He is sitting on the [chair].|Está sentado en la silla.
+table=mesa|A cat was on the [table].|Había un gato sobre la mesa.
+door=puerta|Can someone please open the [door]?|¿Alguien puede abrir la puerta, por favor?
+window=ventana|Did you leave the [window] open?|¿Has dejado la ventana abierta?
+kitchen=cocina|It's very hot in the [kitchen].|En la cocina hace mucho calor.
+bathroom=baño|The [bathroom] is on the right.|El cuarto de baño está a la derecha.
+bedroom=dormitorio|The door opens into the [bedroom].|Esa puerta da paso al dormitorio.
+garden=jardín|Is your father in the [garden]?|¿Está vuestro padre en el jardín?
+lamp=lámpara|The [lamp] hung from the ceiling.|La lámpara colgaba del techo.
+mirror=espejo|Don't argue with a [mirror].|No discutas con un espejo.
+wall=pared|Put the desk against the [wall].|Pon el pupitre contra la pared.
+roof=techo|There are holes in the [roof].|Hay agujeros en el tejado.
+stairs=escaleras|There's someone coming up the [stairs].|Hay alguien subiendo las escaleras.
+sofa=sofá|He is lying on the [sofa].|Él está tumbado en el sofá.
+fridge=nevera|Don't leave the [fridge] open.|No te dejes abierta la nevera.
+oven=horno|I've got something in the [oven].|Tengo algo en el horno.
+key=llave|Here's the [key] to your room.|Aquí tienes la llave de tu habitación.
+pillow=almohada|She sleeps with two [pillows].|Ella duerme con dos almohadas.
+blanket=manta|A pillow and a [blanket], please.|Una almohada y una manta, por favor.
+floor=suelo|He was sitting on the [floor].|Él estaba sentado en el suelo.
+shower=ducha|He always sings in the [shower].|Él siempre canta en la ducha.`,
+body:`
+head=cabeza|He hit me on the [head].|Él me golpeó en la cabeza.
+hand=mano|He took her by the [hand].|Él la tomó de la mano.
+foot=pie|He goes to school on [foot].|Va al colegio a pie.
+eye=ojo|She looked me in the [eye].|Ella me miró a los ojos.
+ear=oreja|I can't hear with my left [ear].|No oigo con el oído izquierdo.
+nose=nariz|I can't breathe through my [nose].|No puedo respirar por la nariz.
+mouth=boca|Don't speak with your [mouth] full.|No hables con la boca llena.
+tooth=diente|Brush your [teeth] after each meal.|Cepíllate los dientes después de cada comida.
+arm=brazo|I can't lift my right [arm].|No puedo levantar mi brazo derecho.
+leg=pierna|He fell and hurt his [leg].|Él se cayó y se hizo daño en la pierna.
+finger=dedo|Don't point your [finger] at me.|No me señales con el dedo.
+back=espalda|My [back] hurts a lot.|Me duele mucho la espalda.
+heart=corazón|It's bad for the [heart].|Es malo para el corazón.
+knee=rodilla|Won't you sit on my [knee]?|¿No te vas a sentar en mis rodillas?
+stomach=estómago|I have an upset [stomach].|Tengo el estómago algo revuelto.
+headache=dolor de cabeza|She appears to have a [headache].|Parece que ella tiene dolor de cabeza.
+fever=fiebre|I seem to have a [fever].|Yo creo que tengo fiebre.
+cough=tos|I need some [cough] medicine.|Necesito un medicamento contra la tos.
+medicine=medicina|Have you taken your [medicine] yet?|¿Ya te has tomado la medicina?
+doctor=médico|Can I speak to the [doctor]?|¿Puedo hablar con el médico?
+hospital=hospital|Please take me to the [hospital].|Llévame al hospital, por favor.
+neck=cuello|My [neck] hurts a little.|Me duele el cuello un poco.`,
+jobs:`
+teacher=profesor|Can I speak with the [teacher]?|¿Puedo hablar con el profesor?
+nurse=enfermera|The [nurse] is dressed in white.|La enfermera va vestida de blanco.
+waiter=camarero|He is a [waiter] and an actor.|Él es un camarero, y también un actor.
+cook=cocinero|Is your wife a good [cook]?|¿Es buena cocinera tu esposa?
+driver=conductor|Do you know the bus [driver]?|¿Conoces al conductor del autobús?
+lawyer=abogado|I don't believe he's a [lawyer].|No me creo que sea abogado.
+engineer=ingeniero|My brother became an [engineer].|Mi hermano se hizo ingeniero.
+farmer=granjero|He wanted to be a [farmer].|Él quería ser un granjero.
+actor=actor|He became a famous [actor].|Él se convirtió en un actor famoso.
+writer=escritor|I aim to be a [writer].|Yo aspiro a ser un escritor.
+policeman=policía|A [policeman] came up to him.|Un policía se le acercó.
+dentist=dentista|Can the [dentist] see me today?|¿Puede verme el dentista hoy?
+pilot=piloto|The [pilot] landed the plane safely.|El piloto aterrizó el avión sin problemas.
+secretary=secretaria|I made her my [secretary].|Yo la hice mi secretaria.
+singer=cantante|As a [singer], she's well known.|Ella es bien reconocida como cantante.
+soldier=soldado|That man is a [soldier].|Ese hombre es un soldado.
+artist=artista|He is the greatest living [artist].|Es el más grande de los artistas vivos.
+journalist=periodista|The [journalist] is writing something in their notebook.|El periodista está escribiendo algo en su libreta.
+baker=panadero|The [baker] made a delicious blackberry pie.|El panadero hizo un pastel de moras delicioso.
+scientist=científico|I consider him a great [scientist].|Le considero un gran científico.`,
+city:`
+street=calle|This is a one-way [street].|Esta calle es de dirección única.
+bridge=puente|That [bridge] is made of stone.|Aquel puente está hecho de piedra.
+station=estación|I met him at the [station].|Le conocí en la estación.
+airport=aeropuerto|When will we reach the [airport]?|¿Cuándo vamos a llegar al aeropuerto?
+library=biblioteca|I seldom go to the [library].|Voy muy poco a la biblioteca.
+church=iglesia|I don't often go to [church].|No suelo ir a la iglesia.
+bank=banco|Is the [bank] far from here?|¿El banco está lejos de aquí?
+school=escuela|Are you going to [school] tomorrow?|¿Vas a ir a la escuela mañana?
+museum=museo|It is worth visiting that [museum].|Vale la pena visitar ese museo.
+park=parque|He got lost in the [park].|Él se perdió en el parque.
+restaurant=restaurante|I found that [restaurant] by accident.|Encontré ese restaurante por accidente.
+bus=autobús|He's waiting at the [bus] stop.|Él está esperando en la parada del autobús.
+train=tren|Don't get on the [train] yet.|No suba al tren todavía.
+car=coche|Can I park my [car] here?|¿Puedo aparcar aquí mi coche?
+bicycle=bicicleta|Each of them has a [bicycle].|Cada uno de ellos tiene una bicicleta.
+taxi=taxi|How can I call a [taxi]?|¿Cómo llamo a un taxi?
+plane=avión|My [plane] leaves at six o'clock.|Mi avión sale a las seis.
+ship=barco|What's the name of your [ship]?|¿Cuál es el nombre de tu barco?
+ticket=billete|I think I've lost my [ticket].|Creo que he perdido mi billete.
+traffic=tráfico|How did the [traffic] accident happen?|¿Cómo ocurrió el accidente de tráfico?
+corner=esquina|Someone is hiding in the [corner].|Alguien se está escondiendo en la esquina.
+map=mapa|It's not even on the [map].|Ni siquiera está en el mapa.`,
+nature:`
+sun=sol|Cats like playing in the [sun].|A los gatos les gusta jugar al sol.
+rain=lluvia|The [rain] caught me by surprise.|La lluvia me pilló por sorpresa.
+snow=nieve|A winter without [snow] isn't winter.|Un invierno sin nieve no es invierno.
+wind=viento|Someday I'll run like the [wind].|Algún día correré como el viento.
+cloud=nube|Look at the [cloud] over there.|Mira esa nube de allá.
+storm=tormenta|There's going to be a [storm].|Va a haber una tormenta.
+sky=cielo|He looked up at the [sky].|Él alzó los ojos al cielo.
+moon=luna|Before long, the [moon] came out.|Poco después salió la luna.
+star=estrella|He had discovered a new [star].|Ha descubierto una nueva estrella.
+sea=mar|The [sea] is calm.|El mar está en calma.
+river=río|Can you swim across the [river]?|¿Puedes cruzar el río nadando?
+lake=lago|May I swim in the [lake]?|¿Puedo bañarme en el lago?
+mountain=montaña|Nobody has ever climbed that [mountain].|Nadie ha subido jamás aquella montaña.
+forest=bosque|I got lost in the [forest].|Me perdí en el bosque.
+tree=árbol|A bear can climb a [tree].|Un oso puede subirse a un árbol.
+flower=flor|This [flower] is beautiful, isn't it?|Esta flor es bonita, ¿no?
+island=isla|Few people live on the [island].|Poca gente vive en la isla.
+beach=playa|Children love playing on the [beach].|A los niños les encanta jugar en la playa.
+fire=fuego|A burnt child fears the [fire].|Un niño que se ha quemado le tiene miedo al fuego.
+earth=tierra|[Earth] is a beautiful planet.|La Tierra es un bello planeta.
+grass=césped|The cows are eating [grass].|Las vacas están comiendo hierba.
+leaf=hoja|This [leaf] looks like a star.|Esta hoja se parece a una estrella.`,
+feelings:`
+happy=feliz|A lot of people aren't [happy].|Mucha gente no es feliz.
+sad=triste|He told me a [sad] story.|Él me contó una triste historia.
+angry=enfadado|I'm [angry] about what happened, too.|Yo también estoy enfadado con lo que pasó.
+tired=cansado|If you're [tired], go to bed.|Si estás cansada, vete a la cama.
+bored=aburrido|She is [bored] with this novel.|Ella está aburrida de esta novela.
+nervous=nervioso|Why are you so [nervous]?|¿Por qué estás tan nervioso?
+worried=preocupado|I can tell that you're [worried].|Puedo ver que estás preocupado.
+surprised=sorprendido|I'm [surprised] to find you here.|Estoy sorprendido de encontrarte aquí.
+proud=orgulloso|Are you [proud] of your father?|¿Estáis orgullosos de vuestro padre?
+lonely=solo|I know you feel [lonely].|Sé que te sientes solo.
+jealous=celoso|Why are you [jealous] of me?|¿Por qué estás celoso de mí?
+excited=emocionado|I'm kind of [excited] about this.|Estoy un poco emocionado por esto.
+scared=asustado|Now I'm a little [scared].|Ahora estoy un poco asustada.
+disappointed=decepcionado|I was [disappointed] with your paper.|Me sentí decepcionado por tu artículo.
+hungry=con hambre|I can't believe you're still [hungry].|No me puedo creer que todavía tengas hambre.
+thirsty=con sed|I'm not [thirsty] at the moment.|De momento no tengo sed.
+sleepy=con sueño|I'm kind of [sleepy], too.|La verdad es que yo también tengo sueño.
+ashamed=avergonzado|I was [ashamed] of my behavior.|Estaba avergonzado de mi comportamiento.
+calm=tranquilo|Whatever happens, you must keep [calm].|Pase lo que pase, tienes que mantener la calma.`,
+});
+
+/* Colocaciones: frase | verbos que la admiten | español | ejemplo | traducción */
+CATS.push(['colloc','Palabras que van juntas','🤝'],['links','Sinónimos y opuestos','🪞']);
+const RAW_COLLOC=`
+a mistake|make|cometer un error|Everybody can [make] a mistake.|Todo el mundo puede cometer un error.
+a decision|make|tomar una decisión|We have to [make] a decision today.|Tenemos que tomar una decisión hoy.
+a noise|make|hacer ruido|Please don't [make] a noise.|Por favor, no hagas ruido.
+friends|make,have|hacer amigos|It's easy to [make] friends here.|Es fácil hacer amigos aquí.
+the bed|make|hacer la cama|I never [make] the bed on Sundays.|Los domingos nunca hago la cama.
+a phone call|make,get,take|hacer una llamada|Can I [make] a phone call?|¿Puedo hacer una llamada?
+a promise|make|hacer una promesa|Don't [make] a promise you can't keep.|No hagas una promesa que no puedas cumplir.
+homework|do,have,get|hacer los deberes|The children [do] homework after tea.|Los niños hacen los deberes después de merendar.
+the housework|do|hacer las tareas de la casa|We [do] the housework together.|Hacemos juntos las tareas de la casa.
+the shopping|do|hacer la compra|I [do] the shopping on Fridays.|Hago la compra los viernes.
+the washing-up|do|fregar los platos|Whose turn is it to [do] the washing-up?|¿A quién le toca fregar los platos?
+exercise|do,get|hacer ejercicio|You should [do] exercise every day.|Deberías hacer ejercicio todos los días.
+somebody a favour|do|hacer un favor a alguien|Could you [do] me a favour?|¿Podrías hacerme un favor?
+the ironing|do|planchar|I listen to music when I [do] the ironing.|Escucho música cuando plancho.
+breakfast|have,make,get|desayunar|We usually [have] breakfast at eight.|Normalmente desayunamos a las ocho.
+a headache|have,get|tener dolor de cabeza|I often [have] a headache after work.|A menudo me duele la cabeza después del trabajo.
+a good time|have|pasarlo bien|I hope you [have] a good time in Rome.|Espero que lo pases bien en Roma.
+a baby|have|tener un bebé|They want to [have] a baby.|Quieren tener un bebé.
+fun|have|divertirse|Relax and [have] fun!|¡Relájate y diviértete!
+an argument|have|tener una discusión|My parents never [have] an argument.|Mis padres nunca discuten.
+a photo|take,have,get|hacer una foto|Can you [take] a photo of us?|¿Nos puedes hacer una foto?
+notes|take,make,have|tomar apuntes|Students [take] notes in class.|Los estudiantes toman apuntes en clase.
+an umbrella|take,have,get|llevarse un paraguas|It's raining. [Take] an umbrella.|Está lloviendo. Llévate un paraguas.
+medicine|take,have,get|tomar un medicamento|You need to [take] medicine for that cough.|Tienes que tomar un medicamento para esa tos.
+care of somebody|take|cuidar de alguien|Nurses [take] care of sick people.|Los enfermeros cuidan de los enfermos.
+off your shoes|take|quitarse los zapatos|Please [take] off your shoes.|Quítate los zapatos, por favor.
+shopping|go|ir de compras|Let's [go] shopping this afternoon.|Vamos de compras esta tarde.
+swimming|go|ir a nadar|They [go] swimming every summer.|Van a nadar todos los veranos.
+abroad|go|ir al extranjero|I'd love to [go] abroad next year.|Me encantaría ir al extranjero el año que viene.
+to bed|go,get|irse a la cama|What time do you [go] to bed?|¿A qué hora te vas a la cama?
+on holiday|go|irse de vacaciones|We [go] on holiday in August.|Nos vamos de vacaciones en agosto.
+for a walk|go|ir a dar un paseo|Shall we [go] for a walk?|¿Vamos a dar un paseo?
+married|get|casarse|They want to [get] married in May.|Quieren casarse en mayo.
+lost|get|perderse|Take a map or you'll [get] lost.|Llévate un mapa o te perderás.
+dressed|get|vestirse|[Get] dressed, it's late!|¡Vístete, que es tarde!
+angry|get|enfadarse|Please don't [get] angry with me.|Por favor, no te enfades conmigo.
+better|get,play,do|mejorar|I hope you [get] better soon.|Espero que te mejores pronto.
+the guitar|play,have,get|tocar la guitarra|Can you [play] the guitar?|¿Sabes tocar la guitarra?
+chess|play|jugar al ajedrez|I [play] chess with my grandfather.|Juego al ajedrez con mi abuelo.
+cards|play,have,get,take,make,pay,save,lose|jugar a las cartas|We often [play] cards at night.|A menudo jugamos a las cartas por la noche.
+volleyball|play|jugar al voleibol|Children [play] volleyball on the beach.|Los niños juegan al voleibol en la playa.
+the bill|pay,get,have,take|pagar la cuenta|I'd like to [pay] the bill, please.|Quisiera pagar la cuenta, por favor.
+attention|pay,get,have|prestar atención|[Pay] attention to the teacher.|Presta atención al profesor.
+in cash|pay|pagar en efectivo|Can I [pay] in cash?|¿Puedo pagar en efectivo?
+a joke|tell,make|contar un chiste|My uncle can [tell] a joke very well.|Mi tío cuenta muy bien los chistes.
+the truth|tell,have,get|decir la verdad|You should [tell] the truth.|Deberías decir la verdad.
+a lie|tell|decir una mentira|I never [tell] a lie.|Nunca digo mentiras.
+a story|tell,have,make,get|contar un cuento|[Tell] me a story, Grandma.|Cuéntame un cuento, abuela.`;
+const VERB_ES={make:'hacer',do:'hacer',have:'tener',take:'tomar, llevar',go:'ir',get:'conseguir, ponerse',play:'jugar, tocar',pay:'pagar',tell:'decir, contar'};
+const COLLOC=RAW_COLLOC.trim().split('\n').map(r=>{const[n,v,es,en,ee]=r.split('|');return{n,verbs:v.split(','),v:v.split(',')[0],es,en,ee}});
+RAW_VOCAB.colloc=COLLOC.map(c=>{const up=/\[[A-Z]/.test(c.en),bad=Object.keys(VERB_ES).filter(v=>!c.verbs.includes(v)).map(v=>up?v[0].toUpperCase()+v.slice(1):v);
+  return`${c.v} ${c.n}=${c.es}|${c.en}|${c.ee}|${bad.join(';')}`}).join('\n');
+
+/* Sinónimo y opuesto: palabra | sinónimo | opuesto | grupo (no se mezclan entre sí) | español | ejemplo | traducción */
+const RAW_LINKS=`
+big|large|small|t|grande|They live in a [big] house.|Viven en una casa grande.
+enormous|huge|tiny|t|enorme|An [enormous] dog was at the door.|Había un perro enorme en la puerta.
+happy|glad|sad|f|contento|I'm so [happy] to see you.|Me alegro mucho de verte.
+angry|annoyed|calm|f|enfadado|Why is she [angry] with me?|¿Por qué está enfadada conmigo?
+scared|afraid|brave|f|asustado|The [scared] child began to cry.|El niño asustado empezó a llorar.
+fast|quick|slow|s|rápido|This is a very [fast] train.|Este es un tren muy rápido.
+easy|simple|difficult|d|fácil|That was an [easy] question.|Era una pregunta fácil.
+begin|start|finish|v|empezar|The lessons [begin] at nine.|Las clases empiezan a las nueve.
+beautiful|lovely|ugly|b|precioso|What a [beautiful] garden!|¡Qué jardín tan precioso!
+rich|wealthy|poor|r|rico|He became [rich] when he was forty.|Se hizo rico a los cuarenta.
+clever|intelligent|stupid|i|listo|Dolphins are very [clever] animals.|Los delfines son animales muy listos.
+delicious|tasty|disgusting|q|delicioso|Your soup is [delicious].|Tu sopa está deliciosa.
+boring|dull|interesting|w|aburrido|It was a long and [boring] film.|Fue una película larga y aburrida.
+shut|close|open|x|cerrar|[Shut] the window, please.|Cierra la ventana, por favor.
+buy|purchase|sell|y|comprar|I'd like to [buy] this lamp.|Me gustaría comprar esta lámpara.
+ill|sick|healthy|h|enfermo|She was [ill] all week.|Estuvo enferma toda la semana.
+quiet|silent|noisy|n|silencioso|It's a small, [quiet] village.|Es un pueblo pequeño y silencioso.
+correct|right|wrong|c|correcto|That's the [correct] answer.|Esa es la respuesta correcta.
+clean||dirty|z|limpio|Are your hands [clean]?|¿Tienes las manos limpias?
+full||empty|z|lleno|The bus is [full].|El autobús está lleno.
+early||late|z|pronto|We arrived too [early].|Llegamos demasiado pronto.
+strong||weak|z|fuerte|You need to be [strong] to lift that.|Hay que ser fuerte para levantar eso.
+heavy||light|z|pesado|This bag is really [heavy].|Esta bolsa es muy pesada.
+safe||dangerous|z|seguro|Is it [safe] to swim here?|¿Es seguro nadar aquí?
+wet||dry|z|mojado|My shoes are [wet].|Tengo los zapatos mojados.
+cheap||expensive|z|barato|We found a [cheap] hotel.|Encontramos un hotel barato.
+high||low|z|alto (precio, montaña)|The prices are very [high].|Los precios son muy altos.
+long||short|z|largo|It was a [long] journey.|Fue un viaje largo.
+young||old|z|joven|She's too [young] to drive.|Es demasiado joven para conducir.
+near||far|z|cerca|My office is [near] here.|Mi oficina está cerca de aquí.
+always||never|z|siempre|He [always] tells the truth.|Siempre dice la verdad.
+hot||cold|z|caliente|Careful, the plate is [hot].|Cuidado, el plato está caliente.
+rude|impolite|polite|p|maleducado|It's [rude] to shout at people.|Es de mala educación gritar a la gente.
+tired|sleepy|energetic|e|cansado|I'm [tired]. I need a break.|Estoy cansado. Necesito un descanso.`;
+const LINKS=RAW_LINKS.trim().split('\n').map(r=>{const[w,syn,opp,g,es,en,ee]=r.split('|');return{w,syn,opp,g,es,en,ee}});
+RAW_VOCAB.links=LINKS.map(l=>`${l.w}=${l.es}|${l.en}|${l.ee}`).join('\n');
+
 /* ---------- Utilidades ---------- */
 const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -830,6 +1092,10 @@ const VOCAB=Object.entries(RAW_VOCAB).flatMap(([cat,txt])=>{
   L.forEach(x=>{if(!x.own){const up=/^[A-Z]/.test(x.target)&&x.target!=='T-shirt';
     x.disPool=pool.filter(y=>y!==x).map(y=>y.target==='T-shirt'?y.target:up?cap(y.target):y.target.replace(/^./,c=>c.toLowerCase()))}});
   return L});
+/* Sinónimos: también valen como respuesta; el mismo grupo nunca sale como distractor */
+VOCAB.filter(v=>v.cat==='links').forEach((v,i)=>{v.link=LINKS[i];if(v.link.syn)v.alts=[v.link.syn].map(x=>/^[A-Z]/.test(v.target)?cap(x):x);
+  const ok=LINKS.filter(l=>l.g==='z'||l.g!==v.link.g).map(l=>l.w).filter(w=>w!==v.word);v.disPool=/^[A-Z]/.test(v.target)?ok.map(cap):ok});
+VOCAB.filter(v=>v.cat==='colloc').forEach((v,i)=>{v.col=COLLOC[i];v.why=`${v.word} = ${v.wordEs}. Con ${v.col.v} también: ${COLLOC.filter(c=>c.v===v.col.v&&c.n!==v.col.n).slice(0,3).map(c=>c.n).join(', ')}.`});
 const IRREGULAR=RAW_IRR.split(';').map(r=>{const[base,past,pp,...es]=r.split(' ');return{id:'r:'+base,base,past,pp,es:es.join(' ')}});
 const ERRORS=RAW_ERR.trim().split('\n').map((r,k)=>{const[lesson,w,ok,es,why]=r.split('|'),p=parseTarget(w),[target,...alts]=splitList(ok);
   return{id:'e:'+k,lesson,pre:p.pre,post:p.post,target,alts,en:p.pre+target+p.post,dis:[p.target],es,why,hint:''}});
@@ -977,13 +1243,15 @@ const soundKey=s=>norm(s).replace(/used to/g,'use to').replace(/whose/g,"who's")
    Para añadir un tipo: una entrada con label, lv (1 reconocer, 2 construir, 3 producir) y build(ctx).
    build devuelve null si no hay material; ctx.take(filtro) entrega una frase aún no usada.
    kind elige el dibujo: options, type, order, pairs, card, fix, triplet, speak. */
+const THEMED=['clothes','animals','food','house','body','jobs','city','nature','feelings'];
+const AMBIG=new Set(['chicken','fish','cook','fly','fire','earth','shower','ring','park','calm','back','star','rain','snow','water']);
 const options=(good,bad)=>shuffle([{t:good,ok:true},...shuffle(uniqBy(bad.filter(x=>norm(x)!==norm(good)),norm)).slice(0,3).map(t=>({t}))]);
 const distract=s=>s.dis.length>=2?s.dis:s.disPool||s.dis;
 const after=s=>({en:s.en,es:s.es,why:s.why,target:s.target,pre:s.pre,post:s.post});
 const FORM={'+':'afirmativa','-':'negativa','?':'pregunta'};
 const ACTIVITIES={
  choice:{label:'Elegir la forma',lv:1,build(c){const s=c.take(x=>x.target&&distract(x).length>1);if(!s)return null;
-   if(s.cat&&s.cat!=='preps'&&s.cat!=='forms'&&Math.random()<.5){const same=shuffle(VOCAB.filter(v=>v.cat===s.cat&&v!==s&&v.wordEs!==s.wordEs)),inv=Math.random()<.5;
+   if(s.cat&&s.cat!=='preps'&&s.cat!=='forms'&&Math.random()<.5){const same=shuffle((s.peers||VOCAB.filter(v=>v.cat===s.cat)).filter(v=>v.word!==s.word&&v.wordEs!==s.wordEs&&!(s.link&&v.link.g===s.link.g&&s.link.g!=='z'))),inv=Math.random()<.5;
      return{kind:'options',title:inv?'¿Cómo se dice?':'¿Qué significa?',big:inv?s.wordEs:s.word,emoji:s.emoji,say:inv?'':s.word,opts:options(inv?s.word:s.wordEs,same.map(v=>inv?v.word:v.wordEs)),ids:[s.id],after:after(s)}}
    return{kind:'options',title:'Elige la opción correcta',gap:s,sub:s.es,opts:options(s.target,distract(s)),ids:[s.id],after:after(s)}}},
  listenChoose:{label:'Escuchar y elegir',lv:1,audio:1,build(c){const s=c.take(x=>x.target&&x.en.length<75);if(!s)return null;
@@ -994,8 +1262,9 @@ const ACTIVITIES={
    const bad=near.map(t=>genPhrase(g.b,t,g.s,g.form)).filter(x=>x.es!==g.es);
    return{kind:'options',title:inv?'¿Cuál es en inglés?':'¿Cuál es en español?',big:inv?g.es:g.en,say:inv?'':g.en,opts:options(inv?g.en:g.es,bad.map(x=>inv?x.en:x.es)),ids:[g.id],after:genAfter(g)}}},
  matchPairs:{label:'Emparejar',lv:1,build(c){let ps;const vs=c.items.filter(x=>x.cat);
-   if(vs.length>=5&&(!c.tenses.length||Math.random()<.5)){const cat=pick(vs).cat;ps=uniqBy(uniqBy(shuffle(vs.filter(v=>v.cat===cat)),v=>v.wordEs),v=>v.word).slice(0,5).map(v=>({en:v.word,es:v.wordEs,id:v.id}))}
-   else if(c.tenses.length){const L=[];for(let k=0;k<80&&L.length<5;k++){const g=randomGen(c.tenses.length>1?c.tenses:c.tenses,{forms:['+','-'],noWe:1});if(!L.some(x=>x.b===g.b||x.es===g.es))L.push(g)}
+   if(vs.length>=5&&(!c.tenses.length||Math.random()<.5)){const cat=pick(vs).cat;if(cat==='colloc'){const vb=shuffle(Object.keys(VERB_ES)),L=[];for(const v of vb){const o=shuffle(COLLOC.filter(x=>x.v===v)).find(x=>!L.some(y=>x.verbs.includes(y.c.v)||y.c.verbs.includes(v)));if(o)L.push({en:v,es:o.n,c:o,id:VOCAB.find(k=>k.col===o).id});if(L.length===5)break}
+     if(L.length>3)return{kind:'pairs',title:'¿Qué palabras van juntas?',pairs:L,ids:[L[0].id],after:{en:'',es:'',why:L.map(p=>`${p.en} ${p.es} = ${p.c.es}`).join(' · ')}}}ps=uniqBy(uniqBy(shuffle(vs.filter(v=>v.cat===cat)),v=>v.wordEs),v=>v.word).slice(0,5).map(v=>({en:v.word,es:v.wordEs,id:v.id}))}
+   else if(c.tenses.length){const L=[];for(let k=0;k<80&&L.length<5;k++){const g=randomGen(c.tenses,{forms:['+','-'],noWe:1});if(!L.some(x=>x.b===g.b||x.es===g.es))L.push(g)}
      ps=L.map(g=>({b:g.b,en:conjugateEn(g.b,g.t,g.s,g.form).short,es:(g.s.p===2||g.s.p===5?cap(g.s.es)+' ':'')+conjugateEs(g.b,g.t,g.s.p,g.form==='-'),id:g.id}));ps.forEach(p=>p.es=cap(p.es));ps=uniqBy(ps,p=>p.es)}
    if(!ps||ps.length<4)return null;return{kind:'pairs',title:'Une cada pareja',pairs:ps,ids:[ps[0].id],after:{en:'',es:'',why:ps.map(p=>`${p.en} = ${p.es}`).join(' · ')}}}},
  flashcard:{label:'Tarjetas',lv:1,build(c){const s=c.take(x=>x.target);if(!s)return null;
@@ -1014,10 +1283,20 @@ const ACTIVITIES={
  tenseShift:{label:'Cambiar de tiempo',lv:3,build(c){if(!c.tenses.length)return null;const g=randomGen(c.tenses),from=shuffle(c.known.filter(t=>t!==g.t&&canConj(g.b,t)&&!(g.form==='?'&&(t==='might'||t==='must'))))[0];if(!from)return null;
    const a=genPhrase(g.b,from,g.s,g.form);return{kind:'type',title:`Ponla en ${TENSES[g.t].n}`,big:a.en,say:a.en,sub:g.es,check:v=>checkAnswer(v,g.alt),ref:g.en,ids:[g.id],after:genAfter(g)}}},
  translate:{label:'Traducir',lv:3,build(c){const s=c.take(x=>x.target&&x.en.split(' ').length<10&&!/"/.test(x.en));if(!s)return null;
-   if(s.cat&&s.cat!=='preps'&&s.cat!=='forms'&&s.cat!=='movement'&&!/\?/.test(s.word))return{kind:'type',title:'Escríbelo en inglés',big:s.wordEs,emoji:s.emoji,check:v=>checkAnswer(v,[s.word]),ref:s.word,override:1,ids:[s.id],after:after(s)};
+   if(s.cat&&s.cat!=='preps'&&s.cat!=='forms'&&s.cat!=='movement'&&!/\?/.test(s.word))return{kind:'type',title:'Escríbelo en inglés',lower:1,big:s.wordEs,emoji:s.emoji,check:v=>checkAnswer(v,[s.word,...(s.link?s.alts:[])]),ref:s.word,override:1,ids:[s.id],after:after(s)};
    return{kind:'type',title:'Traduce al inglés',big:s.es,hint:s.hint&&!s.cat?s.hint:'',check:v=>checkAnswer(v,fullAccept(s)),ref:s.en,override:1,ids:[s.id],after:after(s)}}},
  dictation:{label:'Dictado',lv:3,audio:1,build(c){const s=c.take(x=>x.target&&x.en.split(' ').length<10);if(!s)return null;
    return{kind:'type',title:'Escribe lo que oyes',audio:s.en,check:v=>checkAnswer(v,[s.en]),ref:s.en,ids:[s.id],after:after(s)}}},
+ goesWith:{label:'¿Qué va con…?',lv:1,build(c){const have=c.items.filter(x=>x.col&&!c.used.has(x.id));if(!have.length)return null;
+   const v=pick(have).col.v,yes=shuffle(COLLOC.filter(x=>x.v===v)).slice(0,3),no=shuffle(COLLOC.filter(x=>!x.verbs.includes(v))).slice(0,3);if(yes.length<3)return null;
+   const ids=yes.map(y=>VOCAB.find(k=>k.col===y).id);ids.forEach(i=>c.used.add(i));
+   return{kind:'multi',title:'Toca las 3 que van con…',big:v.toUpperCase(),opts:shuffle([...yes.map(y=>({t:y.n,ok:true})),...no.map(y=>({t:y.n}))]),ids,after:{en:yes.map(y=>`${v} ${y.n}`).join(', ')+'.',es:yes.map(y=>y.es).join(', ')+'.',why:'Estas parejas se aprenden juntas: en inglés no se traducen palabra por palabra.'}}}},
+ oddOne:{label:'La intrusa',lv:1,build(c){const cats=[...new Set(c.items.filter(x=>THEMED.includes(x.cat)).map(x=>x.cat))];if(!cats.length)return null;
+   const k=pick(cats),all=q=>shuffle(VOCAB.filter(v=>v.cat===q&&!v.own&&!AMBIG.has(v.word))),in3=all(k).slice(0,3),o=all(pick(THEMED.filter(q=>q!==k)))[0];
+   return{kind:'options',title:'¿Cuál es la intrusa?',sub:'Tres son del mismo tema. Una no.',opts:shuffle([...in3.map(v=>({t:v.word})),{t:o.word,ok:true}]),ids:[o.id],after:{en:o.word,es:o.wordEs,why:`${in3.map(v=>`${v.word} = ${v.wordEs}`).join(' · ')}: ${CATS.find(q=>q[0]===k)[1].toLowerCase()}.`}}}},
+ related:{label:'Sinónimos y opuestos',lv:1,build(c){const s=c.take(x=>x.link);if(!s)return null;const l=s.link,opp=!l.syn||Math.random()<.5,good=opp?l.opp:l.syn;
+   const bad=LINKS.filter(x=>x!==l&&(x.g!==l.g||l.g==='z')).flatMap(x=>[x.w,x.opp]).filter(x=>![l.w,l.syn,l.opp].includes(x));
+   return{kind:'options',title:opp?'Busca el contrario':'Busca el sinónimo',big:l.w,say:l.w,sub:l.es,opts:options(good,shuffle(bad).slice(0,6)),ids:[s.id],after:{...after(s),why:`${l.w}${l.syn?` ≈ ${l.syn}`:''} · contrario: ${l.opp}`}}}},
  speak:{label:'Hablar',lv:3,mic:1,build(c){const s=c.take(x=>x.target&&x.en.split(' ').length<11);if(!s)return null;
    return{kind:'speak',title:'Léela en voz alta',big:s.en,say:s.en,sub:s.es,ids:[s.id],after:after(s)}}}};
 const genAfter=g=>({en:g.en,es:g.es,why:`${TENSES[g.t].n} → ${TENSES[g.t].es}.`,parts:g.parts});
@@ -1040,17 +1319,21 @@ function buildSession(slots,{allowed}){
 
 /* ---------- Progreso ---------- */
 const KEY='ingles-verbos-v1';
-const blank=()=>({v:1,lessons:{},box:{},err:{},streak:{last:'',n:0},set:{voice:'',rate:.9,auto:true,unlock:false,mic:true}});
+const blank=()=>({v:1,lessons:{},box:{},err:{},mine:[],streak:{last:'',n:0},set:{size:1.15,voice:'',rate:.9,auto:true,unlock:false,mic:true}});
 const dayKey=(d=new Date)=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const dayNum=()=>{const d=new Date;return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)};
 /* Solo se aceptan claves conocidas y números: vale para lo guardado y para lo importado */
 function clean(o){const b=blank();if(!o||typeof o!=='object')return b;const num=(x,a,z)=>Math.min(z,Math.max(a,Number(x)||0));
   LESSONS.forEach(l=>{if(o.lessons?.[l.id]!=null)b.lessons[l.id]=num(o.lessons[l.id],0,100)});
-  Object.entries(o.box||{}).forEach(([k,x])=>{if((ITEM.has(k)||TENSES[k.slice(2)])&&x)b.box[k]={b:num(x.b,1,5),d:num(x.d,0,1e6)}});
+  Object.entries(o.box||{}).forEach(([k,x])=>{if((ITEM.has(k)||TENSES[k.slice(2)]||(k.startsWith('m:')&&k.length<90))&&x)b.box[k]={b:num(x.b,1,5),d:num(x.d,0,1e6)}});
+  const str=(x,n)=>typeof x==='string'?x.trim().slice(0,n):'';
+  if(Array.isArray(o.mine))b.mine=uniqBy(o.mine.slice(0,3000).filter(Array.isArray).map(m=>[str(m[0],60),str(m[1],6),str(m[2],120),(Array.isArray(m[3])?m[3]:[]).slice(0,3).filter(Array.isArray).map(e=>[str(e[0],200),str(e[1],200)]).filter(e=>/\[.+\]/.test(e[0]))]).filter(m=>m[0]&&m[2]),m=>m[0].toLowerCase());
   ERRORS.forEach(e=>{if(o.err?.[e.id])b.err[e.id]=num(o.err[e.id],0,9)});
   if(/^\d{4}-\d\d-\d\d$/.test(o.streak?.last))b.streak={last:o.streak.last,n:num(o.streak.n,0,1e5)};
-  const s=o.set||{};b.set={voice:typeof s.voice==='string'?s.voice:'',rate:num(s.rate||.9,.5,1.2),auto:s.auto!==false,unlock:!!s.unlock,mic:s.mic!==false};return b}
+  const s=o.set||{};b.set={size:SIZES.some(z=>z[0]===s.size)?s.size:1.15,voice:typeof s.voice==='string'?s.voice:'',rate:num(s.rate||.9,.5,1.2),auto:s.auto!==false,unlock:!!s.unlock,mic:s.mic!==false};return b}
+const SIZES=[[1,'Normal'],[1.15,'Grande'],[1.3,'Muy grande'],[1.5,'Enorme']];
 let S=blank(),saveOk=true;
+const applySize=()=>document.documentElement.style.setProperty('--z',S.set.size);
 try{S=clean(JSON.parse(localStorage.getItem(KEY)))}catch{}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch{if(saveOk){saveOk=false;toast('Este navegador no deja guardar el progreso. Copia una copia de seguridad en Ajustes antes de cerrar.')}}}
 const GAP=[0,0,1,3,7,16];
@@ -1059,6 +1342,27 @@ const dueIds=()=>Object.entries(S.box).filter(([,x])=>x.d<=dayNum()).map(([k])=>
 const isOpen=l=>S.set.unlock||l.i===0||(S.lessons[LESSONS[l.i-1].id]||0)>=70;
 const openLessons=()=>LESSONS.filter(isOpen);
 const nextLesson=()=>LESSONS.find(l=>isOpen(l)&&(S.lessons[l.id]||0)<70)||LESSONS.find(l=>(S.lessons[l.id]||0)<70)||LESSONS[35];
+
+applySize();
+
+/* ---------- Mis palabras y diccionario ----------
+   S.mine: [palabra, tipo, español, [[frase con [hueco], traducción], ...]] */
+const mineId=w=>'m:'+w.toLowerCase();
+function mineItems(){const L=S.mine.map(([w,pos,es,ex])=>{const e=ex.length?pick(ex):null,t=e?parseTarget(e[0]):{pre:'',target:w,post:'',en:w};
+    return{...t,id:mineId(w),cat:'mine',word:w,wordEs:es,emoji:'',pos,es:e?e[1]:es,own:false,dis:[],hint:es,alts:[],why:`${w} = ${es}`}});
+  L.forEach(x=>{x.peers=L;const same=(L.length>80?Array.from({length:60},()=>pick(L)):L).filter(y=>y!==x&&y.wordEs!==x.wordEs),up=/^[A-Z]/.test(x.target)&&x.pre==='';const P=[...same.filter(y=>y.pos===x.pos),...same];
+    x.disPool=uniqBy(P,y=>y.target.toLowerCase()).slice(0,8).map(y=>up?cap(y.target):y.pre===''?y.target.toLowerCase():y.target).filter(t=>norm(t)!==norm(x.target))});
+  L.forEach(x=>ITEM.set(x.id,x));return L}
+let DIC=null,dicWait=null;
+const loadDic=()=>DIC?Promise.resolve(DIC):dicWait||=fetch('./diccionario.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{DIC=d;DIC.byW=new Map(d.map(r=>[r[0].toLowerCase(),r]));DIC.es=new Map;d.forEach(r=>{const k=r[1]+r[2].split(',')[0];DIC.es.has(k)?DIC.es.get(k).push(r[0]):DIC.es.set(k,[r[0]])});return d}).catch(e=>{dicWait=null;throw e});
+const S0=new Map; /* palabras recién quitadas, por si se vuelven a añadir */
+const has=w=>S.mine.some(m=>m[0].toLowerCase()===w.toLowerCase());
+const addRow=r=>{if(!has(r[0]))S.mine.push([r[0],r[1],r[2],r[3].map(e=>[e[0],e[1]])])};
+const baseForms=w=>[w,w.replace(/ies$/,'y'),w.replace(/es$/,''),w.replace(/s$/,''),w.replace(/ied$/,'y'),w.replace(/ed$/,''),w.replace(/ed$/,'e'),w.replace(/ing$/,''),w.replace(/ing$/,'e'),w.replace(/(.)\1(ed|ing)$/,'$1'),IRREGULAR.find(v=>v.past.split('/').includes(w)||v.pp===w)?.base].filter(Boolean);
+const lookup=w=>{for(const f of baseForms(w.toLowerCase())){const r=DIC.byW.get(f);if(r)return r}};
+const similar=r=>(DIC.es.get(r[1]+r[2].split(',')[0])||[]).filter(w=>w!==r[0]).slice(0,3);
+const PN={n:'nombre',v:'verbo',adj:'adjetivo',adv:'adverbio',prep:'preposición',conj:'conector',pron:'pronombre'};
+const LEVELS=[['Básicas',0,600],['Frecuentes',600,1500],['Intermedias',1500,2800],['Avanzadas',2800,9999]];
 
 /* ---------- Audio ---------- */
 const synth=window.speechSynthesis;let voices=[],asked=false;
@@ -1111,7 +1415,7 @@ const installHelp=()=>!isPwa||installed()||installEvt?'':`<p class="small soft">
 
 /* ---------- Pantallas ---------- */
 let tab='inicio',sub=null,session=null;
-const ui={verb:'work',person:0,form:'+',seg:'conj',tl:'',q:'',lp:0,lf:'+',free:{t:new Set(['ps','past']),l:new Set,c:new Set,a:new Set}};
+const ui={verb:'work',person:0,form:'+',dq:'',lv:0,seg:'conj',tl:'',q:'',lp:0,lf:'+',free:{t:new Set(['ps','past']),l:new Set,c:new Set,a:new Set}};
 const seg=(name,opts,val)=>`<div class="seg">${opts.map(([v,l])=>`<button data-set="${name}" data-v="${v}" aria-pressed="${v===String(val)}">${l}</button>`).join('')}</div>`;
 const FORMS=[['+','+ afirmar'],['-','− negar'],['?','? preguntar']];
 const conjRow=(b,t,s,f)=>{const v=CORE_BY[b],e=conjugateEn(b,t,s,f),q=f==='?'?'?':'';
@@ -1137,9 +1441,11 @@ const SCREENS={
     const shape={dot:`<i class="dot" style="left:${t.x}%"></i>`,ghost:`<i class="ghost" style="left:${t.x}%"></i>`,bar:`<i style="left:${t.x}%;width:${t.w}%"></i>`,rep:`<i class="rep" style="left:${t.x}%;width:${t.w}%"></i>`,arrow:`<i style="left:${t.x}%;width:${t.w}%"></i>`,two:`<i class="dot" style="left:${t.x}%"></i><i class="dot light" style="left:${t.x+t.w}%"></i>`}[t.m];
     return`<button class="tl" data-set="tl" data-v="${ui.tl===k?'':k}" aria-expanded="${ui.tl===k}"><b>${t.n}</b><span class="bar"><i class="now"></i>${shape}</span></button>${ui.tl===k?`<div class="note"><p>${t.use}. En español: ${t.es}.</p>${conjRow(ui.verb,k,PEOPLE[2],'+')}</div>`:''}`}).join('')}</div>`;
   return h+`<button class="big" data-go="irr">Practicar irregulares</button><label>Buscar<input type="search" id="q" data-in="q" value="${esc(ui.q)}" placeholder="go, fui, comprar…" autocapitalize="off" autocomplete="off" spellcheck="false"></label><div id="irrlist">${irrList()}</div>`},
- vocabulario(){return`<h1>Vocabulario</h1><div class="grid2">${CATS.map(([k,n,e])=>{const L=VOCAB.filter(v=>v.cat===k),ok=L.filter(v=>(S.box[v.id]?.b||0)>=3).length;return`<button class="cat" data-open="cat:${k}"><span>${e}</span>${n}<small>${ok} de ${L.length} aprendidas</small></button>`}).join('')}
+ vocabulario(){return`<h1>Vocabulario</h1><div class="list"><button class="row" data-open="dic"><span class="grow"><b>Diccionario</b><small>Más de 4.000 palabras con frases. Búscalas o añádelas de 20 en 20</small></span><span aria-hidden="true">→</span></button>
+  <button class="row" data-open="mine"><span class="grow"><b>Mis palabras</b><small>${S.mine.length?`${S.mine.length} guardadas · ${S.mine.filter(m=>(S.box[mineId(m[0])]?.b||0)>=3).length} aprendidas`:'Aún no has añadido ninguna'}</small></span><span aria-hidden="true">→</span></button>
+  <button class="row" data-go="connect"><span class="grow"><b>Conectar palabras</b><small>Parejas, intrusas, sinónimos y opuestos</small></span><span aria-hidden="true">→</span></button></div><div class="grid2">${CATS.map(([k,n,e])=>{const L=VOCAB.filter(v=>v.cat===k),ok=L.filter(v=>(S.box[v.id]?.b||0)>=3).length;return`<button class="cat" data-open="cat:${k}"><span>${e}</span>${n}<small>${ok} de ${L.length} aprendidas</small></button>`}).join('')}
   <button class="cat" data-open="irr"><span>📖</span>Verbos irregulares<small>${IRREGULAR.filter(v=>(S.box[v.id]?.b||0)>=3).length} de ${IRREGULAR.length} aprendidos</small></button></div>`},
- ajustes(){const s=S.set;return`<h1>Ajustes</h1>${installRow()}${installHelp()}<section class="list"><h2>Audio</h2>
+ ajustes(){const s=S.set;return`<h1>Ajustes</h1>${installRow()}${installHelp()}<section class="list"><h2>Tamaño de letra</h2><div class="chips">${SIZES.map(([z,n])=>`<button data-size="${z}" aria-pressed="${z===s.size}">${n}</button>`).join('')}</div><p class="soft">I've been learning English for a year.</p></section><section class="list"><h2>Audio</h2>
   <label>Voz inglesa<select id="voice" data-in="voice"><option value="">Automática${getVoice()?` (${esc(getVoice().name)})`:''}</option>${voices.map(v=>`<option value="${esc(v.voiceURI)}"${v.voiceURI===s.voice?' selected':''}>${esc(v.name)} · ${esc(v.lang)}</option>`).join('')}</select></label>
   <label>Velocidad<select id="rate" data-in="rate">${[[.7,'Lenta'],[.9,'Normal'],[1.05,'Rápida']].map(([v,l])=>`<option value="${v}"${v===s.rate?' selected':''}>${l}</option>`).join('')}</select></label>
   <button class="big sec" data-say="Hello! I'm learning English verbs.">🔊 Probar la voz</button>
@@ -1152,7 +1458,8 @@ const SCREENS={
   ${topWin?'<button class="big sec" data-go="saveFile">Guardar copia en un archivo</button><button class="big sec" data-go="loadFile">Cargar un archivo</button><input type="file" id="bfile" accept=".json,application/json,text/plain" hidden>':''}
   <p class="small soft">También puedes copiar este texto, o pegar aquí uno guardado.</p>
   <textarea id="backup" rows="4" aria-label="Copia de seguridad" spellcheck="false">${esc(JSON.stringify(S))}</textarea>
-  <button class="big sec" data-go="copy">Copiar</button><button class="big sec" data-go="import">Importar lo pegado</button><button class="big sec" data-go="reset">Borrar mi progreso</button></section>`}};
+  <button class="big sec" data-go="copy">Copiar</button><button class="big sec" data-go="import">Importar lo pegado</button><button class="big sec" data-go="reset">Borrar mi progreso</button></section>
+  <details><summary>Fuentes del diccionario</summary><div class="small"><p>Traducciones: <a href="https://es.wiktionary.org/">Wikcionario</a> y <a href="https://en.wiktionary.org/">Wiktionary</a>, a través de Langle, con licencia CC BY-SA 4.0. Frases: autores de <a href="https://tatoeba.org/">Tatoeba</a>, con licencia CC BY 2.0 FR. Seleccionadas y adaptadas para esta app.</p></div></details>`}};
 const PAT={ABC:'Tres formas distintas',ABB:'Pasado y participio iguales',ABA:'Base y participio iguales',AAA:'Las tres iguales'};
 const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 function irrList(){const q=plain(ui.q.trim()),L=IRREGULAR.filter(v=>!q||plain([v.base,v.past,v.pp,v.es].join(' ')).includes(q));
@@ -1165,6 +1472,18 @@ function lessonScreen(l){const s=PEOPLE[ui.lp],v=CORE_BY[ui.verb];
   <section class="list"><h2>Pruébalo tú</h2><label>Verbo<select id="lverb" data-in="verb">${CORE.map(x=>`<option value="${x.b}"${x.b===ui.verb?' selected':''}>${x.b} = ${x.inf}</option>`).join('')}</select></label>${persons(ui.lp,'lp')}${seg('lf',FORMS,ui.lf)}<div>${l.tn.map(t=>conjRow(v.b,t,s,ui.lf)).join('')}</div></section>
   <button class="big" data-start="${l.id}">Empezar 10 ejercicios</button>`}
 function catScreen(k){const[,n]=CATS.find(c=>c[0]===k);return`<button class="back" data-back>← Vocabulario</button><h1>${n}</h1><button class="big" data-cat="${k}">Practicar</button><div class="list">${VOCAB.filter(v=>v.cat===k).map(v=>`<div class="row">${k==='movement'?mv(v.word):''}<span class="grow">${v.emoji?v.emoji+' ':''}<b>${esc(v.word)}</b> = ${esc(v.wordEs)}<small>${esc(v.en)}<br>${esc(v.es)}</small></span>${snd(v.en)}</div>`).join('')}</div>`}
+const wordRow=(r,extra='')=>`<div class="row"><span class="grow"><b>${esc(r[0])}</b> = ${esc(r[2])}${PN[r[1]]?`<small>${PN[r[1]]}${extra}</small>`:''}${r[3].map(e=>`<small style="margin-top:6px">${esc(e[0].replace(/[\[\]]/g,''))}<br>${esc(e[1])}</small>`).slice(0,2).join('')}</span><span class="ctl">${snd(r[0]+(r[3][0]?'. '+r[3][0][0].replace(/[\[\]]/g,''):''))}<button class="add ${has(r[0])?'on':''}" data-add="${esc(r[0])}" aria-label="${has(r[0])?'Quitar de':'Añadir a'} mis palabras: ${esc(r[0])}">${has(r[0])?'✓':'+'}</button></span></div>`;
+function dicResults(){const q=plain(ui.dq.trim());if(!DIC)return'<p class="soft">Cargando el diccionario…</p>';if(!q)return'';
+  const sc=r=>{const w=plain(r[0]),g=plain(r[2]).split(', ');return w===q?0:g[0]===q?1:g.includes(q)?2:w.startsWith(q)?3:g.some(x=>x.startsWith(q))?4:9};
+  let L=DIC.map((r,i)=>[sc(r),i,r]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).slice(0,25).map(x=>x[2]);if(!L.length||L[0][0]!==q){const f=lookup(q);if(f&&!L.includes(f))L.unshift(f)}
+  return L.length?L.map(r=>{const s=similar(r);return wordRow(r,s.length?` · parecidas: ${esc(s.join(', '))}`:'')}).join(''):`<p>«${esc(ui.dq)}» no está en el diccionario. Puedes añadirla tú en <b>Mis palabras</b>.</p>`}
+function dicScreen(){if(!DIC)loadDic().then(()=>{if(sub==='dic'&&!session)render()}).catch(()=>{const e=$('#dicres');if(e)e.innerHTML='<p>No se ha podido cargar el diccionario. Comprueba que has subido <b>diccionario.json</b> y abre la app una vez con conexión.</p>'});
+  const[n,a,z]=LEVELS[ui.lv];return`<button class="back" data-back>← Vocabulario</button><h1>Diccionario</h1><label>Busca en inglés o en español<input type="search" id="dq" data-in="dq" value="${esc(ui.dq)}" placeholder="kitchen, cocina…" autocapitalize="off" autocomplete="off" spellcheck="false"></label><div id="dicres" class="list">${dicResults()}</div>
+  <section class="list"><h2>Añadir muchas de una vez</h2><p class="soft">Elige el nivel. Añado las 20 más usadas que todavía no tengas.</p><div class="chips">${LEVELS.map(([l],i)=>`<button data-set="lv" data-v="${i}" aria-pressed="${i===+ui.lv}">${l}</button>`).join('')}</div><button class="big" data-go="pack">Añadir 20 palabras</button></section>
+  <details><summary>Pegar mi propia lista</summary><div><p class="soft small">Una palabra por línea o separadas por comas, en inglés. Busco la traducción y las frases. Si una no está, escribe <b>palabra = traducción</b>.</p><textarea id="paste" rows="6" aria-label="Lista de palabras" placeholder="kitchen&#10;borrow&#10;spoon = cuchara" autocapitalize="off" spellcheck="false"></textarea><button class="big sec" data-go="paste">Añadir la lista</button></div></details>`}
+function mineScreen(){return`<button class="back" data-back>← Vocabulario</button><h1>Mis palabras</h1>${S.mine.length>3?'<button class="big" data-go="mine">Practicar</button>':`<p class="soft">Añade al menos 4 palabras para poder practicar.</p><button class="big" data-open="dic">Ir al diccionario</button>`}
+  <details><summary>Añadir una a mano</summary><div><label>En inglés<input type="text" id="mw" autocapitalize="off" autocomplete="off" spellcheck="false"></label><label>En español<input type="text" id="me" autocomplete="off"></label><label>Frase en inglés (opcional)<input type="text" id="mx" autocomplete="off" spellcheck="false"></label><label>Traducción de la frase<input type="text" id="my" autocomplete="off"></label><button class="big sec" data-go="byhand">Guardar</button></div></details>
+  <div class="list">${[...S.mine].reverse().slice(0,150).map(r=>wordRow(r)).join('')}</div>${S.mine.length>150?'<p class="soft">Se muestran las 150 últimas. Todas entran en la práctica.</p>':''}`}
 const MAIN={ps:['1B'],pc:['1C','3B'],past:['2A'],pastc:['2B'],going:['3A'],will:['6A','6B'],pp:['4A','4B','9B'],used:['11A'],would:['9A'],should:['8A'],haveto:['7C'],must:['7C'],might:['11B'],pastp:['12A'],can:[]};
 const OTHER=LESSONS.filter(l=>!Object.values(MAIN).flat().includes(l.id));
 function freeScreen(){const f=ui.free,ch=(k,v,l)=>`<button data-free="${k}" data-v="${v}" aria-pressed="${f[k].has(v)}">${l}</button>`;
@@ -1175,7 +1494,7 @@ const ICON={inicio:'M3 11 12 4l9 7v9H3z',lecciones:'M4 5h16v14H4zM8 9h8M8 13h5',
 const NAMES={inicio:'Inicio',lecciones:'Lecciones',verbos:'Verbos',vocabulario:'Palabras',ajustes:'Ajustes'};
 function render(top){
   $('#nav div').innerHTML=Object.keys(NAMES).map(k=>`<button data-tab="${k}"${k===tab?' aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICON[k]}"/></svg>${NAMES[k]}</button>`).join('');
-  $('#app').innerHTML=!sub?SCREENS[tab]():sub==='free'?freeScreen():sub.startsWith('cat:')?catScreen(sub.slice(4)):lessonScreen(LESSONS.find(l=>l.id===sub));if(top)scrollTo(0,0)}
+  $('#app').innerHTML=!sub?SCREENS[tab]():sub==='free'?freeScreen():sub==='dic'?dicScreen():sub==='mine'?mineScreen():sub.startsWith('cat:')?catScreen(sub.slice(4)):lessonScreen(LESSONS.find(l=>l.id===sub));if(top)scrollTo(0,0)}
 function openSub(s){sub=s;try{history.pushState({sub:s},'')}catch{}render(true)}
 
 /* ---------- Lanzar sesiones ---------- */
@@ -1188,10 +1507,10 @@ function lessonSlots(l){const prev=LESSONS.slice(0,l.i),known=[...new Set(LESSON
     const base={lv,known:[...new Set(known)],err:x=>ERR_ON(x)&&LESSONS.find(y=>y.id===x.lesson).i<=l.i};
     return rev?{...base,items:prev.flatMap(x=>x.sentences),tenses:[...new Set(prev.flatMap(x=>x.tn))]}
       :{...base,items:l.sentences,tenses:focus?[]:main,irr:!!l.irr||(!focus&&main.some(t=>IRR_TENSES.includes(t)))}})}
-function dailySlots(){const open=openLessons(),items=open.slice(-9).flatMap(l=>l.sentences),tenses=[...new Set(open.flatMap(l=>l.tn))],known=tenses.length>2?tenses:['ps','past','pc'];
+function dailySlots(){const my=mineItems();const open=openLessons(),items=open.slice(-9).flatMap(l=>l.sentences),tenses=[...new Set(open.flatMap(l=>l.tn))],known=tenses.length>2?tenses:['ps','past','pc'];
   const due=shuffle(dueIds()).slice(0,5),err=x=>ERR_ON(x)&&open.some(l=>l.id===x.lesson),base={known,err};
-  const slots=due.map(id=>id.startsWith('t:')?{...base,items:[],tenses:[id.slice(2)],irr:false}:id.startsWith('r:')?{...base,irr:true,irrOnly:id}:{...base,items:[ITEM.get(id)],tenses:[],irr:false});
-  while(slots.length<10){const i=slots.length;slots.push(i%3===0?{...base,items:VOCAB,tenses:[],irr:false}:{...base,items,tenses,irr:tenses.includes('past')})}
+  const slots=due.map(id=>id.startsWith('t:')?{...base,items:[],tenses:[id.slice(2)],irr:false}:id.startsWith('r:')?{...base,irr:true,irrOnly:id}:{...base,items:[ITEM.get(id)],tenses:[],irr:false}).filter(s=>s.items?.[0]!==undefined||s.tenses?.length||s.irr);
+  while(slots.length<10){const i=slots.length;slots.push(i%3===0?{...base,items:my.length>7&&i%2?my:VOCAB,tenses:[],irr:false}:{...base,items,tenses,irr:tenses.includes('past')})}
   return shuffle(slots)}
 function start(slots,o={}){const al=o.allowed||allowedTypes();
   const list=buildSession(slots,{allowed:al});if(!list.length)return toast('Con esa selección no salen ejercicios. Marca más temas o más actividades.');
@@ -1215,13 +1534,16 @@ function promptHtml(e){let h='';
 const foot=(h,c='')=>{const f=$('.foot');f.className='foot '+c;f.innerHTML=h};
 const checkBtn='<button class="big" id="chk" disabled>Comprobar</button>';
 function showEx(){stopRec();synth?.cancel();ex=session.list[session.i];ex.answered=false;const e=ex;
-  $('#ses').innerHTML=`<div class="top"><button data-quit aria-label="Salir">✕</button><div class="prog" role="progressbar" aria-label="Progreso" aria-valuenow="${session.i}" aria-valuemax="${session.list.length}"><i style="width:${session.i/session.list.length*100}%"></i></div></div><div class="ex"><h1 tabindex="-1">${esc(e.title)}</h1>${e.first?'':'<p class="small soft">Lo repasamos porque antes fallaste.</p>'}<div class="ex-b" style="display:contents"></div></div><div class="foot"></div>`;
+  $('#ses').innerHTML=`<div class="top"><button data-quit aria-label="Salir">✕</button><div class="prog" role="progressbar" aria-label="Progreso" aria-valuenow="${session.i}" aria-valuemax="${session.list.length}"><i style="width:${session.i/session.list.length*100}%"></i></div><button class="aa" data-aa aria-label="Cambiar tamaño de letra">Aa</button></div><div class="ex"><h1 tabindex="-1">${esc(e.title)}</h1>${e.first?'':'<p class="small soft">Lo repasamos porque antes fallaste.</p>'}<div class="ex-b" style="display:contents"></div></div><div class="foot"></div>`;
   RENDER[e.kind](e,$('.ex-b'));if(e.audio&&session.i>0)say(e.audio)}
 function bindCheck(fn){const b=$('#chk');b.onclick=fn;return b}
 const RENDER={
  options(e,r){r.innerHTML=promptHtml(e)+`<div class="opts">${e.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o.t)}</button>`).join('')}</div>`;foot(checkBtn+(e.audio?NOHEAR:''));let sel=-1;
   $$('.opt',r).forEach(b=>b.onclick=()=>{if(e.answered)return;sel=+b.dataset.i;$$('.opt',r).forEach(x=>x.classList.toggle('sel',x===b));$('#chk').disabled=false});
   bindCheck(()=>{$$('.opt',r).forEach((b,i)=>b.classList.add(e.opts[i].ok?'ok':i===sel?'no':'x'));answer(!!e.opts[sel].ok)})},
+ multi(e,r){r.innerHTML=`<p class="verb V">${esc(e.big)}</p><div class="multi">${e.opts.map((o,i)=>`<button class="opt" data-i="${i}" aria-pressed="false">${esc(o.t)}</button>`).join('')}</div>`;foot(checkBtn);const need=e.opts.filter(o=>o.ok).length,sel=new Set;
+  $$('.opt',r).forEach(b=>b.onclick=()=>{if(e.answered)return;const i=+b.dataset.i;sel.has(i)?sel.delete(i):sel.size<need&&sel.add(i);b.classList.toggle('sel',sel.has(i));b.setAttribute('aria-pressed',sel.has(i));$('#chk').disabled=sel.size<need});
+  bindCheck(()=>{$$('.opt',r).forEach((b,i)=>b.classList.add(e.opts[i].ok?'ok':sel.has(i)?'no':'x'));answer([...sel].every(i=>e.opts[i].ok))})},
  type(e,r){r.innerHTML=promptHtml(e)+`<input type="text" id="ans" aria-label="Tu respuesta en inglés" placeholder="Escribe en inglés" ${INPUT}>`;foot(checkBtn+(e.audio?NOHEAR:'<button class="link" id="dunno">No lo sé</button>'));
   const inp=$('#ans'),go=()=>{if(e.answered||!inp.value.trim())return;inp.readOnly=true;inp.blur();const ok=e.check(inp.value);answer(ok,{given:inp.value,near:!ok&&nearMiss(inp.value,e.ref)})};
   inp.oninput=()=>$('#chk').disabled=!inp.value.trim();inp.onkeydown=k=>{if(k.key==='Enter'){k.preventDefault();go()}};bindCheck(go);if($('#dunno'))$('#dunno').onclick=()=>{inp.readOnly=true;answer(false)};if(session.i&&!e.audio)inp.focus({preventScroll:true})},
@@ -1281,7 +1603,22 @@ const irrSlots=()=>Array.from({length:10},(_,i)=>({items:LESSONS.filter(l=>['2A'
 function freeSlots(){const f=ui.free,items=[...[...f.t].flatMap(t=>MAIN[t]),...f.l].flatMap(id=>LESSONS.find(l=>l.id===id).sentences),voc=VOCAB.filter(v=>f.c.has(v.cat)),tenses=[...f.t],src=[];
   if(items.length||tenses.length)src.push({items:uniqBy(items,x=>x.id),tenses,irr:false});if(voc.length)src.push({items:voc,tenses:[],irr:false});if(f.c.has('irr'))src.push({items:[],tenses:[],irr:true});
   return src.length?shuffle(Array.from({length:10},(_,i)=>src[i%src.length])):[]}
+const CONNECT=['goesWith','oddOne','related','matchPairs'];
+const connectSlots=()=>{const G={goesWith:'colloc',oddOne:0,related:'links',matchPairs:'colloc'};const it={colloc:VOCAB.filter(v=>v.cat==='colloc'),links:VOCAB.filter(v=>v.cat==='links'),0:VOCAB.filter(v=>THEMED.includes(v.cat))};
+  return Array.from({length:10},(_,i)=>({items:it[G[CONNECT[i%4]]],tenses:[],irr:false}))};
+const mineSlots=()=>{const items=mineItems();return Array.from({length:10},()=>({items,tenses:[],irr:false}))};
 const GO={
+ connect:()=>start(connectSlots(),{remake:connectSlots,allowed:CONNECT}),
+ mine:()=>start(mineSlots(),{remake:mineSlots}),
+ async pack(){try{await loadDic()}catch{return toast('No se ha podido cargar el diccionario. Abre la app una vez con conexión.')}
+  const[n,a,z]=LEVELS[ui.lv],known=new Set(VOCAB.map(v=>v.word.toLowerCase())),L=DIC.slice(a,z).filter(r=>!has(r[0])&&!known.has(r[0].toLowerCase())).slice(0,20);if(!L.length)return toast('Ya tienes todas las de este nivel. Prueba con el siguiente.');
+  L.forEach(addRow);save();sub='mine';render(true);toast(`Añadidas ${L.length}: ${L.slice(0,4).map(r=>r[0]).join(', ')}…`)},
+ async paste(){const t=$('#paste').value;if(!t.trim())return toast('Pega primero tus palabras.');try{await loadDic()}catch{return toast('No se ha podido cargar el diccionario. Abre la app una vez con conexión.')}
+  const miss=[];let n=0;t.split(/[\n,;]+/).map(x=>x.trim()).filter(Boolean).slice(0,500).forEach(x=>{const[w,es]=x.split(/\s*=\s*/);if(!w||w.length>60)return;const r=lookup(w);if(has(r?r[0]:w))return;if(es)S.mine.push([w,r?.[1]||'',es.slice(0,120),r?r[3].map(e=>[e[0],e[1]]):[]]);else if(r)addRow(r);else return miss.push(w);n++});
+  save();render();if(miss.length){$('#paste').value=miss.map(w=>w+' = ').join('\n');$('#paste').closest('details').open=true}toast(`${n===1?'Añadida 1 palabra':`Añadidas ${n} palabras`}.${miss.length?` No encuentro ${miss.length}: escribe su traducción detrás del signo =.`:''}`)},
+ byhand(){const w=$('#mw').value.trim(),es=$('#me').value.trim(),x=$('#mx').value.trim(),y=$('#my').value.trim();if(!w||!es)return toast('Escribe la palabra y su traducción.');if(has(w))return toast('Ya tienes esa palabra.');
+  const i=x.toLowerCase().indexOf(w.toLowerCase());if(x&&(i<0||!y))return toast(i<0?`La frase tiene que contener «${w}».`:'Escribe también la traducción de la frase.');
+  S.mine.push([w.slice(0,60),'',es.slice(0,120),x?[[`${x.slice(0,i)}[${x.slice(i,i+w.length)}]${x.slice(i+w.length)}`,y]]:[]]);S=clean(S);save();render();toast(`«${w}» guardada.`)},
  daily:()=>start(dailySlots(),{remake:dailySlots}),
  irr:()=>start(irrSlots(),{remake:irrSlots}),
  free(){const o={remake:freeSlots,allowed:ui.free.a.size?allowedTypes().filter(t=>ui.free.a.has(t)):undefined};const s=freeSlots();if(!s.length)return toast('Marca al menos un tiempo, un tema o una categoría.');start(s,o)},
@@ -1289,11 +1626,14 @@ const GO={
  async install(){const e=installEvt;if(!e)return;installEvt=null;e.prompt();try{await e.userChoice}catch{}render()},
  saveFile(){const u=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download=`ingles-progreso-${dayKey()}.json`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);toast('Copia guardada en Descargas.')},
  loadFile(){const f=$('#bfile');f.onchange=async()=>{const x=f.files[0];if(!x)return;$('#backup').value=await x.text();f.value='';GO.import()};f.click()},
- async import(){let o;try{o=JSON.parse($('#backup').value);if(o?.v!==1)throw 0}catch{return toast('Ese texto no es una copia válida. Tiene que estar entera, de llave a llave.')}if(await ask('¿Importar esta copia?','Sustituirá el progreso de este móvil.','Importar')){S=clean(o);save();render();toast('Progreso importado.')}},
+ async import(){let o;try{o=JSON.parse($('#backup').value);if(o?.v!==1)throw 0}catch{return toast('Ese texto no es una copia válida. Tiene que estar entera, de llave a llave.')}if(await ask('¿Importar esta copia?','Sustituirá el progreso de este móvil.','Importar')){S=clean(o);applySize();save();render();toast('Progreso importado.')}},
  async reset(){if(await ask('¿Borrar tu progreso?','Se pierden lecciones, repasos y racha. No se puede deshacer.','Borrar')){const set=S.set;S=blank();S.set=set;save();render(true);toast('Progreso borrado.')}}};
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
   if(d.say){e.preventDefault();return say(d.say,'slow'in d)}
   if('quit'in d)return quit();if('skip'in d)return skip();
+  if(d.size){S.set.size=+d.size;applySize();save();return render()}
+  if('aa'in d){const i=SIZES.findIndex(z=>z[0]===S.set.size);S.set.size=SIZES[(i+1)%SIZES.length][0];applySize();save();return toast(`Letra: ${SIZES[(i+1)%SIZES.length][1].toLowerCase()}`)}
+  if(d.add){const w=d.add;if(has(w)){S0.set(w,S.mine.find(m=>m[0]===w));S.mine=S.mine.filter(m=>m[0]!==w);delete S.box[mineId(w)]}else addRow(DIC.byW.get(w.toLowerCase())||S0.get(w));save();if(sub==='mine')return render();b.classList.toggle('on',has(w));b.textContent=has(w)?'✓':'+';b.setAttribute('aria-label',`${has(w)?'Quitar de':'Añadir a'} mis palabras: ${w}`);return}
   if(d.tab){tab=d.tab;sub=null;return render(true)}
   if(d.lesson)return openSub(d.lesson);
   if('back'in d){sub=null;return render(true)}
@@ -1305,10 +1645,11 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||
   if(d.go)GO[d.go]()});
 $('#app').addEventListener('input',e=>{const k=e.target.dataset.in;if(!k)return;const t=e.target;
   if(k==='q'){ui.q=t.value;$('#irrlist').innerHTML=irrList();return}
+  if(k==='dq'){ui.dq=t.value;$('#dicres').innerHTML=dicResults();return}
   if(k==='verb'){ui.verb=t.value;return render()}
   S.set[k]=t.type==='checkbox'?t.checked:k==='rate'?+t.value:t.value;save();$('#backup').value=JSON.stringify(S)});
 if(synth){loadVoices();synth.addEventListener?.('voiceschanged',loadVoices)}
-render();
+mineItems();render();
 </script>
 </body>
 </html>

@@ -30,4 +30,11 @@ App web instalable (PWA) para aprender los tiempos verbales y el vocabulario ing
 | `index.html` | Toda la app: contenido, ejercicios y diseño |
 | `manifest.json` | Nombre, iconos y modo app |
 | `sw.js` | Uso sin conexión y actualizaciones |
+| `diccionario.json` | Más de 4.000 palabras con traducción y frases |
 | `*.png` | Iconos |
+
+## Fuentes y licencias del diccionario
+
+- Traducciones: Wikcionario y Wiktionary, a través de [Langle](https://github.com/stkhat/langle) (`@langle/en-es`). `diccionario.json` se distribuye con licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- Frases: autores de [Tatoeba](https://tatoeba.org/), [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/), a través de [doozan/spanish_data](https://github.com/doozan/spanish_data). En `diccionario.json`, cada frase lleva los números de la frase inglesa y la española: `https://tatoeba.org/sentences/show/NÚMERO`.
+- Cambios: palabras y frases seleccionadas, con la palabra practicada marcada entre corchetes.
